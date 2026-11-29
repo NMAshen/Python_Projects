@@ -1,35 +1,79 @@
 ## Python Course Progress
 
-- [x] **#1** `(00:00:00)` python tutorial for beginners 🐍
-- [x] **#2** `(00:05:49)` variables ❎
-- [x] **#3** `(00:16:05)` type casting 💱
-- [x] **#4** `(00:21:15)` user input ⌨️
-- [x] **#5** `(00:32:42)` ⭐ madlibs game 📖
-- [x] **#6** `(00:37:55)` arithmetic & math 📐
-- [x] **#7** `(00:51:46)` if statements 🤔
-- [x] **#8** `(01:00:06)` ⭐ calculator program 🧮
-- [x] **#9** `(01:05:59)` ⭐ weight conversion program 🏋️
-- [x] **#10** `(01:09:59)` ⭐ temperature conversion program 🌡️
-- [x] **#11** `(01:13:58)` logical operators 🌦️
-- [x] **#12** `(01:21:28)` conditional expressions ❓
-- [x] **#13** `(01:27:03)` string methods 〰️
-- [x] **#14** `(01:39:08)` string indexing ✂️
-- [x] **#15** `(01:46:35)` format specifiers 💬
-- [x] **#16** `(01:51:55)` while loops ♾️
-- [x] **#17** `(01:58:53)` ⭐ compound interest calculator 💵
-- [x] **#18** `(02:06:28)` for loops 🔁
-- [ ] **#19** `(02:11:33)` ⭐ countdown timer program ⌛
-- [ ] **#20** `(02:17:28)` nested loops ➿
-- [ ] **#21** `(02:23:03)` lists, sets, and tuples 🍎
-- [ ] **#22** `(02:38:08)` ⭐ shopping cart program 🛒
-- [ ] **#23** `(02:45:21)` 2D collections ⬜
-- [ ] **#24** `(02:53:59)` ⭐ quiz game 💯
-- [ ] **#25** `(03:03:27)` dictionaries 📙
-- [ ] **#26** `(03:11:33)` ⭐ concession stand program 🍿
-- [ ] **#27** `(03:19:42)` random numbers 🎲
-- [ ] **#28** `(03:24:16)` ⭐ number guessing game 🔢
-- [ ] **#29** `(03:32:37)` ⭐ rock, paper, scissors game 🗿
-- [ ] **#30** `(03:42:06)` ⭐ dice roller program ⚂
-- [ ] **#31** `(03:52:12)` functions 📞
-- [ ] **#32** `(04:02:50)` default arguments 👍
-- [ ] **#33** `(04:08:56)` keyword
+- [x] **#1** python tutorial for beginners 🐍
+- [x] **#2** variables ❎
+- [x] **#3** type casting 💱
+- [x] **#4** user input ⌨️
+- [x] **#5** ⭐ madlibs game 📖
+- [x] **#6** arithmetic & math 📐
+- [x] **#7** if statements 🤔
+- [x] **#8** ⭐ calculator program 🧮
+- [x] **#9** ⭐ weight conversion program 🏋️
+- [x] **#10** ⭐ temperature conversion program 🌡️
+- [x] **#11** logical operators 🌦️
+- [x] **#12** conditional expressions ❓
+- [x] **#13** string methods 〰️
+- [x] **#14** string indexing ✂️
+- [x] **#15** format specifiers 💬
+- [x] **#16** while loops ♾️
+- [x] **#17** ⭐ compound interest calculator 💵
+- [x] **#18** for loops 🔁
+- [ ] **#19** ⭐ countdown timer program ⌛
+- [ ] **#20** nested loops ➿
+- [ ] **#21** lists, sets, and tuples 🍎
+- [ ] **#22** ⭐ shopping cart program 🛒
+- [ ] **#23** 2D collections ⬜
+- [ ] **#24** ⭐ quiz game 💯
+- [ ] **#25** dictionaries 📙
+- [ ] **#26** ⭐ concession stand program 🍿
+- [ ] **#27** random numbers 🎲
+- [ ] **#28** ⭐ number guessing game 🔢
+- [ ] **#29** ⭐ rock, paper, scissors game 🗿
+- [ ] **#30** ⭐ dice roller program ⚂
+- [ ] **#31** functions 📞
+- [ ] **#32** default arguments 👍
+- [ ] **#33** keyword arguments 🗝️
+- [ ] **#34** *args & **kwargs 📦
+- [ ] **#35** iterables 🔂
+- [ ] **#36** membership operators 🔎
+- [ ] **#37** list comprehensions 📃
+- [ ] **#38** match-case statements 📆
+- [ ] **#39** modules 📨
+- [ ] **#40** scope resolution 🔬
+- [ ] **#41** if name == 'main': 📥
+- [ ] **#42** ⭐ banking program 💰
+- [ ] **#43** ⭐ slot machine 🎰
+- [ ] **#44** ⭐ encryption program 🔐
+- [ ] **#45** ⭐ hangman game 🕺
+- [ ] **#46** python object oriented programming 🚗
+- [ ] **#47** class variables 🎓
+- [ ] **#48** inheritance 👨‍👦‍👦
+- [ ] **#49** multiple inheritance 🐟
+- [ ] **#50** super() 🔴
+- [ ] **#51** polymorphism 🎭
+- [ ] **#52** duck typing 🦆
+- [ ] **#53** static methods ⚡
+- [ ] **#54** class methods 🏫
+- [ ] **#55** magic methods 🌟
+- [ ] **#56** @property ⚙️
+- [ ] **#57** decorators 🎊
+- [ ] **#58** exception handling 🚦
+- [ ] **#59** file detection 🕵️‍♂️
+- [ ] **#60** writing files ✍
+- [ ] **#61** reading files 🔍
+- [ ] **#62** dates & times 📅
+- [ ] **#63** ⭐ alarm clock ⏰
+- [ ] **#64** multithreading 🧵
+- [ ] **#65** request API data ↩️
+- [ ] **#66** PyQt5 GUI intro 🖥️
+- [ ] **#67** PyQt5 labels 🏷️
+- [ ] **#68** PyQt5 images 📷
+- [ ] **#69** PyQt5 layout managers 🧲
+- [ ] **#70** PyQt5 buttons 🛎️
+- [ ] **#71** PyQt5 checkboxes ✅
+- [ ] **#72** PyQt5 radio buttons 🔘
+- [ ] **#73** PyQt5 line edits 💬
+- [ ] **#74** PyQt5 CSS styles 🎨
+- [ ] **#75** ⭐ digital clock program 🕒
+- [ ] **#76** ⭐ stopwatch program ⏱
+- [ ] **#77** ⭐ weather API app ☀️
